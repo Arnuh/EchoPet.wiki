@@ -1,0 +1,1 @@
+Feel like you can make EchoPet better? Got something awesome to contribute? We're always looking for help! Feel free to place a [fork in this repository](../fork) and [submit a pull request!](../pulls)
