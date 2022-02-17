@@ -15,8 +15,8 @@ The following table can be used as a guide to configuring the config.yml, genera
 |sql.host|localhost|Database Host|
 |sql.port|3306|Database Port|
 |sql.database|EchoPet|Database Name|
-|sql.username|none|Database Authentication|
-|sql.password|none|Database Authentication|
+|sql.username|root|Database Authentication|
+|sql.password|''|Database Authentication|
 |petNames.key|allow|List of Pet Names which are 'deny' or 'allow'.|
 |petNamesRegexMatching|true|Enable regex matching for entries under petNamesRegex|
 |stripDiacriticsFromNames|true|Strip diacritics from pet names|
@@ -28,6 +28,14 @@ The following table can be used as a guide to configuring the config.yml, genera
 |sendForceMessage|true|If a data value is forced by configuration (see below), a message will be sent to the player notifying them of forced data.|
 
 ----
+
+### SQL
+Starting with EchoPet v1.2, [HikariCP](https://github.com/brettwooldridge/HikariCP) is now being used. I highly recommend to read the [HikariCP Wiki](https://github.com/brettwooldridge/HikariCP/wiki) if you plan to use SQL for EchoPet.
+
+EchoPet by default sets `rewriteBatchedStatements`, `cachePrepStmts`, `useServerPrepStmts` to `true`. All three should have no downsides and are compatible with modern SQL server versions.
+
+To configure HikariCP or to override the default configuration options, you can create a `hikaricp.properties` file in EchoPets plugin configuration folder.
+An example propertiles file is provided [here](https://github.com/brettwooldridge/HikariCP/wiki/MySQL-Configuration). You can then research the [HikariCP Configuration Options](https://github.com/brettwooldridge/HikariCP#gear-configuration-knobs-baby) for all options and explanations.
 
 ### Pet Selector
 Configure Pet Selector menu.
