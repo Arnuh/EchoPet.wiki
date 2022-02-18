@@ -10,7 +10,6 @@ The following table can be used as a guide to configuring the config.yml, genera
 |commandString|pet|The string used when registering the plugin’s main command. If it is set to **ec**, the main command will be `/ec`.|
 |autoUpdate|false|Boolean value that determines whether the plugin automatically downloads new releases without notifying the console.|
 |checkForUpdates|true|Boolean value. Activates or deactivates the AutoUpdate Checker. Players with the **echopet.update** permission will be notified of updates if set to true.|
-|sql.overrideFile|true|If true, Pets saved to a MySQL Database will override those saved to a file (Default and AutoSave Pets)|
 |sql.use|false|Whether or not to utilise MySQL|
 |sql.host|localhost|Database Host|
 |sql.port|3306|Database Port|
@@ -20,8 +19,6 @@ The following table can be used as a guide to configuring the config.yml, genera
 |petNames.key|allow|List of Pet Names which are 'deny' or 'allow'.|
 |petNamesRegexMatching|true|Enable regex matching for entries under petNamesRegex|
 |stripDiacriticsFromNames|true|Strip diacritics from pet names|
-|autoSave|true|Controls activation of the EchoPet AutoSave Function. Useful to prevent data loss in the event of a server crash.|
-|autoSaveTimer|180|The interval at which AutoSave will save all pets to a file.|
 |loadSavedPets|true|Auto-load pets from last session
 |multiworldLoadOverride|true|When true, if *loadSavedPets* is set to false, Pets will still be loaded when players switch worlds
 |sendLoadMessage|true|If *autoLoadSavedPets* is true, send a message that a Pet was loaded|
