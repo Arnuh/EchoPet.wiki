@@ -14,20 +14,20 @@ Key:
         * <font color="orange">(petType)</font> AND <font color="green">[mountType]</font>
             * Data can be specified after the colon, with each value separated by commas
                 * For example:
-
                     > /pet sheep:baby,orange
+            * Data Values can be specified after the data type by adding an equals sign after
+                * If a value is not provided, a default value will be used.
+                * For example:
+                    > /pet irongolem:health=20
             * Mounts are optional and will not be spawned if a type is not defined
             * Pet names can be specified after a semi-colon
                 * Names cannot contain spaces, as this will be registered in the second argument (as a mount type)
                 * [Bukkit Colour Codes](http://wiki.bukkit.org/Help.yml#Text_Color_And_Formatting) are supported
                 * For example:
-
                     > /pet sheep;&6Sheep
             * Names can be combined with data in the same argument:
                 * For example:
-
-                    > /pet sheep;&6Sheep:baby,orange
-                    > /pet sheep:baby,orange;&6Sheep
+                    > /pet sheep;&6Sheep:baby,orange<br/>/pet sheep:baby,orange;&6Sheep
     * <font color="red">echopet.pet.type.(petType)</font> AND <font color="red">echopet.pet.type.[mountType]</font>
     * <font color="purple">echopet.pet.*</font>
     * <font color="purple">echopet.pet.type.*</font>
