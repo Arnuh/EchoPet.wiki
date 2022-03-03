@@ -132,28 +132,32 @@ Each Pet has multiple configurable options specific to each type. There are thre
     * The height a Pet can jump when ridden by its owner
 * Ability To Fly (`pets.<type>.canFly`)
     * Defines if the Pet has the ability to fly when ridden by its owner.
+* Pet Riders (`pets.<type>.riders`)
+    * Determine if the pet allows other pets to be riders.
 
-#### Other Values
+#### Pet Data Values
 
-* Any values under `pet.<type>.allow`, define whether the server allows certain Pet Data types.
-    * For example, the following configuration would allow Blaze Pets to have mounts, but not be on fire.
-
-    ````
-    blaze:
-      allow:
-        mounts: true
-        fire: false
-    ````
-* Any values under `pet.<type>.force`, define whether the server forces certain Pet Data types.
-    * For example, the following configuration would force all Sheep Pets to be Blue and Babies. The Black colour would be optional, but not seen as it would be overridden by the Blue colour
-
-    ````
-    sheep:
-      force:
-        blue: true
-        baby: true
-        black: false
-    ````
+* Values under `pet.<type>.data` determine properties for the valid Pet Data of each Pet.
+    * Allow (`pet.<type>.data.<datatype>.allow`)
+        * If the pet data is allowed for the pet.
+    * Force (`pet.<type>.data.<datatype>.force`)
+        * If the pet data is forcefully enabled when the pet is spawned.
+    * Default (`pet.<type>.data.<datatype>.default`)
+        * Determines the default value of the pet data. The default is used when the player doesn't specify the value during spawn.
+        * Enabling `force` will use the default as the user can't specify a value.
+* Example, the following configuration would disable being able to ride the Iron Golem pet while also force enabling its health with a default of half the max to show "Cracking".
+````
+irongolem:
+  data:
+    ride:
+      default: true
+      allow: false
+      force: false
+    health:
+      allow: true
+      force: true
+      default: 50.0
+````
 
 ### Worlds Section
 
