@@ -227,6 +227,17 @@ Key:
 
 ***
 
+
+* /pet <font color="orange">modify</font>
+    * Modify a specific data and its value for the active pet.
+        * If a value is not provided, a default value will be used.
+        * For example:
+            > /pet modify health 20
+    * <font color="red">echopet.pet.modify</font> AND <font color="red">echopet.pet.type.[pettype].[petdata]</font>
+    * <font color="purple">echopet.pet.*</font>
+
+***
+
 ## Admin Commands
 
 The EchoPet PetAdmin commands are based off the basic ones listed above. A full list of Admin Commands can be found on the [Permissions Wiki](https://github.com/Arnuh/EchoPet/wiki/Permissions#admin-commands) page.
