@@ -34,6 +34,7 @@ A full list of permissions can be found in the [plugin.yml](https://github.com/A
 |/pet default remove|`echopet.pet.default.remove`|Remove your default pet|
 |/pet select|`echopet.pet.select`|Open the Pet Selector GUI menu|
 |/pet selector|`echopet.pet.selector`|Give yourself the Pet Selector|
+|/pet modify|`echopet.pet.modify`|Modify a specific Pet Data value for your current pet|
 
 ### Group Nodes
 
