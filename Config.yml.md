@@ -8,12 +8,11 @@ The following table can be used as a guide to configuring the config.yml, genera
 |Configuration Option|Default|Function And Explanation|
 |:------------------:|:-----:|:----------------------:|
 |commandString|pet|The string used when registering the plugin’s main command. If it is set to **ec**, the main command will be `/ec`.|
-|autoUpdate|false|Boolean value that determines whether the plugin automatically downloads new releases without notifying the console.|
-|checkForUpdates|true|Boolean value. Activates or deactivates the AutoUpdate Checker. Players with the **echopet.update** permission will be notified of updates if set to true.|
+|checkForUpdates|true|Boolean value. Activates or deactivates the Update Checker. Players with the **echopet.update** permission will be notified of updates if set to true.|
 |sql.use|false|Whether or not to utilise MySQL|
 |sql.host|localhost|Database Host|
 |sql.port|3306|Database Port|
-|sql.database|EchoPet|Database Name|
+|sql.database|echopet|Database Name|
 |sql.username|root|Database Authentication|
 |sql.password|''|Database Authentication|
 |petNames.key|allow|List of Pet Names which are 'deny' or 'allow'.|
