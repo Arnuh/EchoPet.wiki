@@ -6,6 +6,7 @@ Pet Types available in the EchoPet plugin are as follows. The types are grouped 
 
 |Pet Type|   |Available Data Values|
 |:------:|:-:|:-------------------:|
+|Allay|![Allay](https://images.wikia.com/minecraft_gamepedia/images/8/81/AllayFace.png)||
 |Axolotl|![Axolotl](https://images.wikia.com/minecraft_gamepedia/images/4/4a/AxolotlFace.png)|Baby, Playing Dead, Lucy, Wild, Gold, Cyan, Blue|
 |Bat|![Bat](https://images.wikia.com/minecraft_gamepedia/images/2/2d/BatFace.png)|Wander|
 |Cat|![Cat](https://images.wikia.com/minecraft_gamepedia/images/a/a2/CatFace.png)|Baby, Sit, Tamed, White, Orange, Magenta, Light Blue, Yellow, Lime, Pink, Gray, Light Gray, Cyan, Purple, Blue, Brown, Green, Red, Black, Tabby, Tuxedo, Red, Siamese, British Shorthair, Calico, Persian, Ragdoll, White, Jellie, Black|
@@ -14,6 +15,7 @@ Pet Types available in the EchoPet plugin are as follows. The types are grouped 
 |Cow|![Cow](https://images.wikia.com/minecraft_gamepedia/images/9/93/CowFace.png)|Baby|
 |Donkey|![Donkey](https://images.wikia.com/minecraft_gamepedia/images/9/99/DonkeyFace.png)|Baby, Saddle|
 |Fox|![Fox](https://images.wikia.com/minecraft_gamepedia/images/8/88/FoxFace.png)|Baby, Sit, Crouch, Head Tilt, Pounce, Sleep, Leg Shake, Red, Snow|
+|Frog|![Frog](https://images.wikia.com/minecraft_gamepedia/images/0/0f/FrogFace.png)|Temperate, Warm, Cold|
 |Glow Squid|![GlowSquid](https://images.wikia.com/minecraft_gamepedia/images/1/15/GlowSquidFace.png)|Dark|
 |Horse|![Horse](https://images.wikia.com/minecraft_gamepedia/images/5/5e/HorseFace.png)|Baby, Saddle, No Armor, Iron Armor, Gold Armor, Diamond Armor, White, Creamy, Chestnut, Brown, Black, Gray, Dark Brown, No Marking, White Socks, White Field, White Dots, Black Dots|
 |Mooshroom|![Mooshroom](https://images.wikia.com/minecraft_gamepedia/images/3/32/MooshroomFace.png)|Baby|
@@ -26,6 +28,7 @@ Pet Types available in the EchoPet plugin are as follows. The types are grouped 
 |Skeleton Horse|![SkeletonHorse](https://images.wikia.com/minecraft_gamepedia/images/d/d5/SkeletonHorseFace.png)|Baby, Saddle|
 |Snow Golem|![SnowGolem](https://images.wikia.com/minecraft_gamepedia/images/5/50/SnowGolemFace.png)|Sheared|
 |Squid|![Squid](https://images.wikia.com/minecraft_gamepedia/images/e/ea/SquidFace.png)||
+|Tadpole|![Tadpole](https://images.wikia.com/minecraft_gamepedia/images/5/5b/TadpoleFace.png)||
 |Strider|![Strider](https://images.wikia.com/minecraft_gamepedia/images/5/55/StriderFace.png)|Baby, Saddle|
 |Tropical Fish|![TropicalFish](https://images.wikia.com/minecraft_gamepedia/images/9/9f/TropicalFishBody.png)|Large, Kob, Sunstreak, Snooper, Dasher, Brinely, Spotty, Flopper, Stripey, glitter, Blockfish, Betty, Clayfish, White, Orange, Magenta, Light Blue, Yellow, Lime, Pink, Gray, Light Gray, Cyan, Purple, Blue, Brown, Green, Red, Black, White Carpet, Orange Carpet, Magenta Carpet, Light Blue Carpet, Yellow Carpet, Lime Carpet, Pink Carpet, Gray Carpet, Light Gray Carpet, Cyan Carpet, Purple Carpet, Blue Carpet, Brown Carpet, Green Carpet, Red Carpet, Black Carpet|
 |Turtle|![Turtle](https://images.wikia.com/minecraft_gamepedia/images/8/8b/TurtleFace.png)|Baby|
@@ -40,8 +43,8 @@ Pet Types available in the EchoPet plugin are as follows. The types are grouped 
 |Cave Spider|![CaveSpider](https://images.wikia.com/minecraft_gamepedia/images/6/6b/CaveSpiderFace.png)||
 |Dolphin|![Dolphin](https://images.wikia.com/minecraft_gamepedia/images/0/0d/DolphinFace.png)||
 |Enderman|![Enderman](https://images.wikia.com/minecraft_gamepedia/images/2/2d/EndermanFace.png)|Screaming|
-|Goat|![Goat](https://images.wikia.com/minecraft_gamepedia/images/4/42/GoatFace.png)|Baby, Screaming|
-|Iron Golem|![IronGolem](https://images.wikia.com/minecraft_gamepedia/images/2/2a/IronGolemFace.png)||
+|Goat|![Goat](https://images.wikia.com/minecraft_gamepedia/images/4/42/GoatFace.png)|Baby, Screaming, Left Horn, Right Horn|
+|Iron Golem|![IronGolem](https://images.wikia.com/minecraft_gamepedia/images/2/2a/IronGolemFace.png)|Health|
 |Llama|![Llama](https://images.wikia.com/minecraft_gamepedia/images/d/d3/LlamaFace.png)|Baby, Creamy, White, Brown, Gray, White Carpet, Orange Carpet, Magenta Carpet, Light Blue Carpet, Yellow Carpet, Lime Carpet, Pink Carpet, Gray Carpet, Light Gray Carpet, Cyan Carpet, Purple Carpet, Blue Carpet, Brown Carpet, Green Carpet, Red Carpet, Black Carpet|
 |Panda|![Panda](https://images.wikia.com/minecraft_gamepedia/images/3/33/PandaFace.png)|Baby, Roll, Sit, Lay Down, Normal, Lazy, Worried, Playful, Aggressive, Weak, Brown, Normal, Lazy, Worried, Playful, Aggressive, Weak, Brown|
 |Polar Bear|![PolarBear](https://images.wikia.com/minecraft_gamepedia/images/0/07/PolarBearFace.png)|Baby, Standing Up|
@@ -76,6 +79,7 @@ Pet Types available in the EchoPet plugin are as follows. The types are grouped 
 |Stray|![Stray](https://images.wikia.com/minecraft_gamepedia/images/0/0f/StrayFace.png)||
 |Vex|![Vex](https://images.wikia.com/minecraft_gamepedia/images/9/9e/VexFace.png)|Powered|
 |Vindicator|![Vindicator](https://images.wikia.com/minecraft_gamepedia/images/0/04/VindicatorFace.png)||
+|Warden|![Warden](https://images.wikia.com/minecraft_gamepedia/images/5/5c/WardenFace.png)|Calm, Agitated, Angry|
 |Witch|![Witch](https://images.wikia.com/minecraft_gamepedia/images/4/4e/WitchFace.png)||
 |Wither Skeleton|![WitherSkeleton](https://images.wikia.com/minecraft_gamepedia/images/7/7c/WitherSkeletonFace.png)||
 |Wither|![Wither](https://images.wikia.com/minecraft_gamepedia/images/8/84/WitherFace.png)|Shield|
