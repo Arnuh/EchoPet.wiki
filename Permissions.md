@@ -7,6 +7,7 @@ Key:
 See the [Commands](https://github.com/DSH105/EchoPet/wiki/Commands) for detailed explanations on each of the commands.
 
 A full list of permissions can be found in the [plugin.yml](https://github.com/Arnuh/EchoPet/blob/master/src/resources/plugin.yml#L19)
+Running a development version? Use the [Development plugin.yml](https://github.com/Arnuh/EchoPet/blob/development/src/resources/plugin.yml#L19)
 
 ----
 
