@@ -111,28 +111,27 @@ Each Pet has multiple configurable options specific to each type. There are thre
         > DSH105's Pet
 * Open DataMenu on Interact (`pets.<type>.interactMenu`)
     * Defines if the Pet's DataMenu opens when the owner interacts with it
-* Start Follow Distance (`pets.<type>.startFollowDistance`)
-    * Range away from the owner before the Pet starts following
-* Stop Follow Distance (`pets.<type>.stopFollowDistance`)
-    * Range away from the owner before the Pet stops following
-* Teleport Distance (`pets.<type>.teleportDistance`)
-    * Range away from the owner before the Pet teleports
-* Attack Damage (`pets.<type>.followSpeedModifier`)
-    * The speed modifier when a pet is following the owner.
-* Player Attack (`pets.<type>.attack.canAttackPlayers`)
-    * Defines whether the Pet can attack player targets
-* Speed While Walking (`pets.<type>.walkSpeed`)
-    * The speed at which a Pet travels when walking.
-* Speed Whilst Ridden (`pets.<type>.rideSpeed`)
-    * The speed at which a Pet travels when ridden by its owner.
-* Speed Whilst Ridden (`pets.<type>.flySpeed`)
-    * The speed at which a Pet travels when flying.
-* Jump Height Whilst Ridden (`pets.<type>.jumpHeight`)
-    * The height a Pet can jump when ridden by its owner
-* Ability To Fly (`pets.<type>.canFly`)
-    * Defines if the Pet has the ability to fly when ridden by its owner.
 * Pet Riders (`pets.<type>.riders`)
     * Determine if the pet allows other pets to be riders.
+
+#### Pet Riding Values
+
+* Values under `pet.<type>.riding` determine properties for riding of each Pet.
+	* Ignore Fall Damage Whilst Ridden (`pets.<type>.riding.ignoreFallDamage`)
+		* Determines if the owner will take fall damage when riding its pet.
+	* Speed Whilst Ridden (`pets.<type>.riding.walkSpeed`)
+		* The speed at which a Pet travels when ridden by its owner.
+	* Speed Whilst Ridden (`pets.<type>.riding.flySpeed`)
+		* The speed at which a Pet travels when flying.
+	* Jump Height Whilst Ridden (`pets.<type>.riding.jumpHeight`)
+		* The height a Pet can jump when ridden by its owner
+	* Ability To Fly (`pets.<type>.riding.canFly`)
+		* Defines if the Pet has the ability to fly when ridden by its owner.
+	* Gravity (`pets.<type>.riding.gravity`)
+		* Modify the gravity of a pet you are riding & flying
+		* Modifier of 0 will make the pet float.
+		* Modifier of 1 will give normal gravity.
+		* Modifier of 0.5 will make the pet fall 50% slower.
 
 #### Pet Data Values
 
@@ -157,6 +156,27 @@ irongolem:
       force: true
       default: 50.0
 ````
+
+#### Pet Goal Values
+
+* Values under `pet.<type>.goal` determine properties for the goals of each Pet.
+	* Speed While Walking (`pets.<type>.goal.walkSpeed`)
+		* The speed at which a Pet travels when walking.
+	* Speed While Flying (`pets.<type>.goal.flySpeed`)
+		* The speed at which a Pet travels when flying.
+	* Follow (`pets.<type>`.goal.follow`)
+		* Start Follow Distance (`pets.<type>`.goal.startDistance`)
+			* Range away from the owner before the Pet starts following
+		* Stop Follow Distance (`pets.<type>`.goal.stopDistance`)
+			* Range away from the owner before the Pet stops following
+		* Teleport Distance (`pets.<type>`.goal.teleportDistance`)
+			* Range away from the owner before the Pet teleports
+		* Speed Modifier (`pets.<type>`.goal.speedModifier`)
+			* Modifier of the current walk or fly speed when following.
+
+#### Pet Brain Values
+
+The brain for a monster is a more complex set of Pet Goals. Currently Brain support for pets is in early testing and shouldn't be used.
 
 ### Worlds Section
 
