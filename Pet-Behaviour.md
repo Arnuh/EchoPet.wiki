@@ -23,14 +23,17 @@ The Pet Selector is another custom GUI Menu that provides access to all the avai
 
 ### Ride Mode And Hat Mode
 
-Ride Mode can be activated through the PetMenu or by executing `/pet ride`. This action requires the 1echopet.pet.ride` permission. The **Portal** effect indicates a change in the status.
+Ride Mode can be activated through the PetMenu or by executing `/pet ride`. This action requires the `echopet.pet.ride` permission. The **Portal** effect indicates a change in the status.
 
 Pets can be controlled using the `W``A``S``D` and `Space Bar` keys, similar to regular player movement. The Ride Speed and Jump Height are configurable. Some Pets are also able to fly by holding the `Space Bar` key. By default, the following Pets have this ability:
+* Allay
 * Bat
+* Bee
 * Blaze
 * Ghast
 * Squid
 * Wither
 * Vex
+* Phantom
 
 Hat Mode can also be activated through the PetMenu (or using `/pet hat`), triggering a **Portal** effect as an indication. When activated, the Pet rides on its owner’s head.
