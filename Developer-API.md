@@ -20,7 +20,7 @@ If you're familiar with Maven, you'll be able to automatically download EchoPet 
 
 Note: Change the version to whatever you require.
 
-### Access The API
+### Accessing The API
 
 The EchoPet Developer API can be accessed used the following method.
 
@@ -61,7 +61,7 @@ Referenced Classes:
 * **GoalType.class**: API Enumeration of already included Goals to add to a Pet's AI
 * **PetGoal.class**: API Super class representing all PetGoals. A tutorial for extending this can be found below.
 
-### Access EchoPetPlugin
+### Accessing EchoPetPlugin
 
 Not everything is provided in the EchoPetAPI class so you may be interested in accessing EchoPet and IEchoPetPlugin.
 
@@ -189,10 +189,13 @@ public class TestPetGoal extends PetGoal{
 }
 ```
 
-You can then add this goal to your pet by doing
+Now add this goal to your pet.
 ```java
 EchoPetAPI.getAPI().addGoal(pet, new TestPetGoal(pet.getEntityPet()), 0);
 ```
+
+And you're done! Any pet with this goal will now teleport to you when it touches a liquid.
+
 ## Detecting Pets
 
 ### Using NamespacedKey
@@ -200,7 +203,7 @@ If you have access to `IEchoPetPlugin`, you can grab the `getPetNamespacedKey` a
 
 Without access to `IEchoPetPlugin`, you can make a `NamespacedKey` using `new NamespacedKey("echopet", "pet")` and check with the type `PersistentDataType.BYTE` like normal.
 
-### Using API
+### Using the API
 Basic idea is you just check if the NMS entity is an instanceof `IEntityPet`
 
 `IEchoPetPlugin#getCraftBukkitUtil#getEntityHandle(Entity)`
