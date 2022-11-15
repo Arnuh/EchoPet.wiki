@@ -1,5 +1,3 @@
-***This page is incomplete and out of date.***
-
 ### As A Maven Dependency
 
 If you're familiar with Maven, you'll be able to automatically download EchoPet as a dependency using the following setup.
@@ -195,6 +193,18 @@ You can then add this goal to your pet by doing
 ```java
 EchoPetAPI.getAPI().addGoal(pet, new TestPetGoal(pet.getEntityPet()), 0);
 ```
+## Detecting Pets
+
+### Using NamespacedKey
+If you have access to `IEchoPetPlugin`, you can grab the `getPetNamespacedKey` and check the PDC of any entity for a byte boolean.
+
+Without access to `IEchoPetPlugin`, you can make a `NamespacedKey` using `new NamespacedKey("echopet", "pet")` and check with the type `PersistentDataType.BYTE` like normal.
+
+### Using API
+Basic idea is you just check if the NMS entity is an instanceof `IEntityPet`
+
+`IEchoPetPlugin#getCraftBukkitUtil#getEntityHandle(Entity)`
+Can be used to achieve this, and you can see an example used in [EchoPet](https://github.com/Arnuh/EchoPet/blob/5a8c9edb7f8b3bfa0f18bebbb829ee35e7b4a12f/modules/EchoPet/src/com/dsh105/echopet/listeners/PetEntityListener.java#L50-L61)
 
 ## Other Examples
 You can see other examples of the API maintained by the Developer of EchoPet in the readme.
