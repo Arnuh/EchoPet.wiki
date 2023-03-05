@@ -9,6 +9,7 @@ Pet Types available in the EchoPet plugin are as follows. The types are grouped 
 |Allay|![Allay](https://images.wikia.com/minecraft_gamepedia/images/8/81/AllayFace.png)||
 |Axolotl|![Axolotl](https://images.wikia.com/minecraft_gamepedia/images/4/4a/AxolotlFace.png)|Baby, Playing Dead, Lucy, Wild, Gold, Cyan, Blue|
 |Bat|![Bat](https://images.wikia.com/minecraft_gamepedia/images/2/2d/BatFace.png)|Wander|
+|Camel|![Camel](https://im.arnah.ca/4HYLepwkWRlapje.png)|Baby, Sitting|
 |Cat|![Cat](https://images.wikia.com/minecraft_gamepedia/images/a/a2/CatFace.png)|Baby, Sit, Tamed, White, Orange, Magenta, Light Blue, Yellow, Lime, Pink, Gray, Light Gray, Cyan, Purple, Blue, Brown, Green, Red, Black, Tabby, Tuxedo, Red, Siamese, British Shorthair, Calico, Persian, Ragdoll, White, Jellie, Black|
 |Chicken|![Chicken](http://images.wikia.com/minecraft/images/5/53/ChickenFace.png)|Baby|
 |Cod|![Cod](https://images.wikia.com/minecraft_gamepedia/images/6/66/CodBody.png)||
